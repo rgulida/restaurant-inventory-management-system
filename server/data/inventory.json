@@ -1,0 +1,37 @@
+[
+  {
+    "id": "Tomato",
+    "currentStock": 46,
+    "minStockLevel": 20,
+    "pricePerOne": 0.5,
+    "expiryDate": "2026-12-07"
+  },
+  {
+    "id": "Cheese",
+    "currentStock": 50,
+    "minStockLevel": 30,
+    "pricePerOne": 1.2,
+    "expiryDate": "2026-10-15"
+  },
+  {
+    "id": "Beef Patty",
+    "currentStock": 85,
+    "minStockLevel": 40,
+    "pricePerOne": 2.5,
+    "expiryDate": "2026-12-07"
+  },
+  {
+    "id": "Lettuce",
+    "currentStock": 15,
+    "minStockLevel": 15,
+    "pricePerOne": 0.3,
+    "expiryDate": "2026-10-10"
+  },
+  {
+    "id": "Burger Bun",
+    "currentStock": 125,
+    "minStockLevel": 50,
+    "pricePerOne": 0.4,
+    "expiryDate": "2026-12-07"
+  }
+]
